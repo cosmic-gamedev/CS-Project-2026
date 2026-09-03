@@ -1,0 +1,35 @@
+===GRAVITY RUN V2.0===
+
+System Requirements--
+Memory: 100MB Minimum
+CPU: Dual Core AMD Radeon 2016 or Comparable
+GPU: AMD Radeon R4 Graphics 2016 or Comparable
+Operating System: Windows 7, Windows 10, Windows 11, Android Honeycomb or later
+
+Bug Fixes--------------
+Shop Errors (Buy box errors during non - purchase times)
+Difficulty Selection (Difficulty select not opening or flickering during initial gameplay)
+Back Button (Back/exit button not working at times during gameplay)
+
+Platform Updates-----
+Android Support Enabled  (All Variations, Honeycomb (3.0) or Later) 
+(Implemented using a Linux - Ubuntu environment via WSL. Android APK, AAB packaged using Buildozer)
+
+Feature Updates------
+New Animation VFX added for Player
+(Implementation using sprite sheets and PixelArray to provide various skins on the same sheet, saving memory)
+New Theme added exclusive for Beta players
+(Implemented by scanning file system for "system_data.json", the main game file. If found then, all data is uploaded to SQL server, and file size is reduced, to only house username data)
+Username System
+(All user data is linked to a personal username, which is assigned a unique primary key ID, all data will live on the web, accessible by the username)
+Global Leaderboard System
+(Basis on high score and total coins, implemented using Structured Query Language and Supabase. 
+Upon registration [local account] each user receives a unique ID, which SQL uses to sort data)
+
+Performance Updates--
+C++ Integration
+(C++ integrated into Python game loop, approximately 40% of C++ code with core functionality using Python/Pygame)
+Looping
+(Fewer 'for' loops between frames, increasing FPS in high stress situations)
+Garbage Collection
+(Manual garbage collection implemented via integrated C++ code, freeing up memory and improving performance)

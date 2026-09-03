@@ -1,0 +1,12 @@
+===GRAVITY RUN BETA V1.3===
+Optimisation Fixes:
+1. File Handling Using .json 
+2. Discard File Handling Using .txt
+
+Bug Fixes:
+1. Impossible Platform Generation In Hard Mode
+2. Overlapping Platforms
+
+Feedback Additions:
+1. Skins and Themes
+2. Coins and InGame Currency
